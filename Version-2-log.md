@@ -26,6 +26,7 @@ The broad tasks to be done are:
 - [ ] Exports index;
 - [ ] Exports flow;
 - [ ] Share transaction sheet;
-- [ ] Camera screen
+- [ ] Camera screen;
+- [ ] Navigation
 
 
