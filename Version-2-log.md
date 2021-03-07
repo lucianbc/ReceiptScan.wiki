@@ -1,6 +1,6 @@
-# Intro
-
 _7-03-2021_
+
+# Intro
 
 Version 2 of ReceiptScan is focused on migrating the old implementation in Jetpack Compose and Coroutines, with feature parity with version 1. This migration should solve some bugs from V1 and create a better experience overall, without weird UI behaviours. As a result of the migration, the app should be split in multiple modules.
 
